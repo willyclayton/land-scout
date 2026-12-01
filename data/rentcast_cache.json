@@ -1,6 +1,110 @@
 {
 "_usage": {
-"2026-11": 10
+"2026-11": 10,
+"2026-12": 10
+},
+"listing:1029-Presshaven-Hill-Rd,-Lakemont,-GA-30552": {
+"addressLine1": "1029 Presshaven Hill Rd",
+"addressLine2": null,
+"assessorID": "LR04 116 L",
+"bathrooms": 5.5,
+"bedrooms": 5,
+"city": "Lakemont",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Wood",
+"fireplace": true,
+"floorCount": 2,
+"foundationType": "Footing",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Metal"
+},
+"formattedAddress": "1029 Presshaven Hill Rd, Lakemont, GA 30552",
+"id": "1029-Presshaven-Hill-Rd,-Lakemont,-GA-30552",
+"latitude": 34.75662,
+"legalDescription": "LEASE 563",
+"longitude": -83.443335,
+"lotSize": 54014,
+"owner": {
+"mailingAddress": {
+"addressLine1": "1111 23rd St NW",
+"addressLine2": "APT PH1C",
+"city": "Washington",
+"formattedAddress": "1111 23rd St NW, APT PH1C, Washington, DC 20037",
+"id": "1111-23rd-St-NW,-APT-PH1C,-Washington,-DC-20037",
+"state": "DC",
+"stateFips": "11",
+"zipCode": "20037"
+},
+"names": [
+"John Scott Greene",
+"Margaret Greene"
+],
+"type": "Individual"
+},
+"ownerOccupied": false,
+"propertyTaxes": {
+"2022": {
+"total": 4211,
+"year": 2022
+},
+"2025": {
+"total": 9260,
+"year": 2025
+}
+},
+"propertyType": "Single Family",
+"squareFootage": 4897,
+"state": "GA",
+"stateFips": "13",
+"taxAssessments": {
+"2022": {
+"improvements": 214844,
+"value": 214844,
+"year": 2022
+},
+"2025": {
+"improvements": 576954,
+"value": 576954,
+"year": 2025
+}
+},
+"yearBuilt": 2020,
+"zipCode": "30552",
+"zoning": "VC"
+},
+"listing:1162-Blacks-Creek-Dr,-Clayton,-GA-30525": {
+"addressLine1": "1162 Blacks Creek Dr",
+"addressLine2": null,
+"bathrooms": 2,
+"bedrooms": 3,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "1162 Blacks Creek Dr, Clayton, GA 30525",
+"history": {
+"2021-12-17": {
+"date": "2021-12-17T00:00:00.000Z",
+"event": "Sale",
+"price": 210000
+}
+},
+"id": "1162-Blacks-Creek-Dr,-Clayton,-GA-30525",
+"lastSaleDate": "2021-12-17T00:00:00.000Z",
+"lastSalePrice": 210000,
+"latitude": 34.921806,
+"longitude": -83.36839,
+"lotSize": 38333,
+"propertyType": "Single Family",
+"squareFootage": 1568,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 1997,
+"zipCode": "30525"
 },
 "listing:12-Bobcat-Ln,-Lakemont,-GA-30552": {
 "addressLine1": "12 Bobcat Ln",
@@ -89,6 +193,163 @@
 "yearBuilt": 1986,
 "zipCode": "30552",
 "zoning": "R1"
+},
+"listing:15-Mississippi-Ln,-Tiger,-GA-30576": {
+"addressLine1": "15 Mississippi Ln",
+"addressLine2": null,
+"assessorID": "025B     005",
+"bathrooms": 3,
+"bedrooms": 4,
+"city": "Tiger",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"cooling": true,
+"coolingType": "Wall",
+"exteriorType": "Siding",
+"heating": true,
+"heatingType": "Baseboard"
+},
+"formattedAddress": "15 Mississippi Ln, Tiger, GA 30576",
+"history": {
+"2020-07-15": {
+"date": "2020-07-15T00:00:00.000Z",
+"event": "Sale",
+"price": 212500
+},
+"2025-07-03": {
+"date": "2025-07-03T00:00:00.000Z",
+"event": "Sale",
+"price": 397000
+}
+},
+"hoa": {
+"fee": 11
+},
+"id": "15-Mississippi-Ln,-Tiger,-GA-30576",
+"lastSaleDate": "2025-07-03T00:00:00.000Z",
+"lastSalePrice": 397000,
+"latitude": 34.818668,
+"legalDescription": "0.92AC LT 34 LL 70 71 LD",
+"longitude": -83.498824,
+"lotSize": 40075,
+"propertyType": "Single Family",
+"squareFootage": 2408,
+"state": "GA",
+"stateFips": "13",
+"subdivision": "POSSUM TROT",
+"yearBuilt": 1988,
+"zipCode": "30576",
+"zoning": "R1"
+},
+"listing:153-Oasis-Ridge-Rd,-Lakemont,-GA-30552": {
+"addressLine1": "153 Oasis Ridge Rd",
+"addressLine2": null,
+"assessorID": "LR05 125",
+"bathrooms": 3,
+"bedrooms": 3,
+"city": "Lakemont",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Other",
+"fireplace": true,
+"floorCount": 1,
+"foundationType": "Footing",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Composition Shingle"
+},
+"formattedAddress": "153 Oasis Ridge Rd, Lakemont, GA 30552",
+"history": {
+"2022-05-03": {
+"date": "2022-05-03T00:00:00.000Z",
+"event": "Sale",
+"price": 982434
+},
+"2025-05-09": {
+"date": "2025-05-09T00:00:00.000Z",
+"event": "Sale",
+"price": 1210000
+}
+},
+"id": "153-Oasis-Ridge-Rd,-Lakemont,-GA-30552",
+"lastSaleDate": "2025-05-09T00:00:00.000Z",
+"lastSalePrice": 1210000,
+"latitude": 34.77763,
+"legalDescription": "LANDLOT:29 DIST:5",
+"longitude": -83.422474,
+"lotSize": 100188,
+"owner": {
+"mailingAddress": {
+"addressLine1": "649 Cooledge Ave NE",
+"addressLine2": null,
+"city": "Atlanta",
+"formattedAddress": "649 Cooledge Ave NE, Atlanta, GA 30306",
+"id": "649-Cooledge-Ave-NE,-Atlanta,-GA-30306",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30306"
+},
+"names": [
+"Russell Ca",
+"RUSSELL FAMILY TR"
+],
+"type": "Individual"
+},
+"ownerOccupied": false,
+"propertyTaxes": {
+"2024": {
+"total": 3732,
+"year": 2024
+}
+},
+"propertyType": "Single Family",
+"squareFootage": 3156,
+"state": "GA",
+"stateFips": "13",
+"taxAssessments": {
+"2024": {
+"improvements": 215515,
+"land": 17008,
+"value": 232523,
+"year": 2024
+}
+},
+"yearBuilt": 2020,
+"zipCode": "30552",
+"zoning": "A"
+},
+"listing:172-Olds-Mountain-Peak-Rd,-Rabun-Gap,-GA-30568": {
+"addressLine1": "172 Olds Mountain Peak Rd",
+"addressLine2": null,
+"bathrooms": 2.5,
+"bedrooms": 2,
+"city": "Rabun Gap",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "172 Olds Mountain Peak Rd, Rabun Gap, GA 30568",
+"history": {
+"2024-09-30": {
+"date": "2024-09-30T00:00:00.000Z",
+"event": "Sale",
+"price": 500000
+}
+},
+"id": "172-Olds-Mountain-Peak-Rd,-Rabun-Gap,-GA-30568",
+"lastSaleDate": "2024-09-30T00:00:00.000Z",
+"lastSalePrice": 500000,
+"latitude": 34.97875,
+"longitude": -83.412681,
+"lotSize": 53143,
+"propertyType": "Single Family",
+"squareFootage": 1600,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2024,
+"zipCode": "30568"
 },
 "listing:24-Turtle-Hill-Ln,-Clayton,-GA-30525": {
 "addressLine1": "24 Turtle Hill Ln",
@@ -275,6 +536,26 @@
 "zipCode": "30525",
 "zoning": "A"
 },
+"listing:616-And-624-River-Vista-Dr,-Dillard,-GA-30537": {
+"addressLine1": "616 And 624 River Vista Dr",
+"addressLine2": null,
+"bathrooms": 1,
+"bedrooms": 2,
+"city": "Dillard",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "616 And 624 River Vista Dr, Dillard, GA 30537",
+"id": "616-And-624-River-Vista-Dr,-Dillard,-GA-30537",
+"latitude": 34.986385,
+"longitude": -83.367607,
+"lotSize": 4356,
+"propertyType": "Single Family",
+"squareFootage": 541,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2019,
+"zipCode": "30537"
+},
 "listing:654-Old-Chechero-Rd,-Clayton,-GA-30525": {
 "addressLine1": "654 Old Chechero Rd",
 "addressLine2": null,
@@ -365,6 +646,35 @@
 "yearBuilt": 2005,
 "zipCode": "30552"
 },
+"listing:71-Jefferson-Ln,-Clayton,-GA-30525": {
+"addressLine1": "71 Jefferson Ln",
+"addressLine2": null,
+"bathrooms": 2,
+"bedrooms": 3,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "71 Jefferson Ln, Clayton, GA 30525",
+"history": {
+"2023-03-31": {
+"date": "2023-03-31T00:00:00.000Z",
+"event": "Sale",
+"price": 285000
+}
+},
+"id": "71-Jefferson-Ln,-Clayton,-GA-30525",
+"lastSaleDate": "2023-03-31T00:00:00.000Z",
+"lastSalePrice": 285000,
+"latitude": 34.897355,
+"longitude": -83.550258,
+"lotSize": 43560,
+"propertyType": "Single Family",
+"squareFootage": 1508,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2001,
+"zipCode": "30525"
+},
 "listing:River-Vista-Dr,-Lot-390,-Dillard,-GA-30537": {
 "addressLine1": "River Vista Dr",
 "addressLine2": "Lot 390",
@@ -379,6 +689,22 @@
 "latitude": 34.984523,
 "longitude": -83.365689,
 "lotSize": 2614,
+"propertyType": "Land",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30537"
+},
+"listing:Sky-High-Dr,-Sky-Valley,-GA-30537": {
+"addressLine1": "Sky High Dr",
+"addressLine2": null,
+"city": "Sky Valley",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "Sky High Dr, Sky Valley, GA 30537",
+"id": "Sky-High-Dr,-Sky-Valley,-GA-30537",
+"latitude": 34.991758,
+"longitude": -83.320795,
+"lotSize": 87120,
 "propertyType": "Land",
 "state": "GA",
 "stateFips": "13",
