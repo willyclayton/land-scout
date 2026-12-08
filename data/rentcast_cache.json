@@ -1,7 +1,7 @@
 {
 "_usage": {
 "2026-11": 10,
-"2026-12": 10
+"2026-12": 20
 },
 "listing:1029-Presshaven-Hill-Rd,-Lakemont,-GA-30552": {
 "addressLine1": "1029 Presshaven Hill Rd",
@@ -76,6 +76,105 @@
 "yearBuilt": 2020,
 "zipCode": "30552",
 "zoning": "VC"
+},
+"listing:112-Gleneagle-Ct,-Unit-303,-Clayton,-GA-30525": {
+"addressLine1": "112 Gleneagle Ct",
+"addressLine2": "Unit 303",
+"assessorID": "052A 404 303",
+"bathrooms": 2,
+"bedrooms": 2,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"architectureType": "Condo / Apartment",
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Aluminum / Vinyl Siding",
+"fireplace": true,
+"foundationType": "Footing",
+"garage": true,
+"garageType": "Carport",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Composition Shingle"
+},
+"formattedAddress": "112 Gleneagle Ct, Unit 303, Clayton, GA 30525",
+"history": {
+"2020-09-29": {
+"date": "2020-09-29T00:00:00.000Z",
+"event": "Sale",
+"price": 187000
+},
+"2021-06-21": {
+"date": "2021-06-21T00:00:00.000Z",
+"event": "Sale",
+"price": 299000
+},
+"2025-08-15": {
+"date": "2025-08-15T00:00:00.000Z",
+"event": "Sale",
+"price": 290000
+}
+},
+"hoa": {
+"fee": 460
+},
+"id": "112-Gleneagle-Ct,-Unit-303,-Clayton,-GA-30525",
+"lastSaleDate": "2025-08-15T00:00:00.000Z",
+"lastSalePrice": 290000,
+"latitude": 34.85865,
+"legalDescription": "UNIT 303",
+"longitude": -83.364743,
+"owner": {
+"mailingAddress": {
+"addressLine1": "112 Gleneagle Ct",
+"addressLine2": null,
+"city": "Clayton",
+"formattedAddress": "112 Gleneagle Ct, Clayton, GA 30525",
+"id": "112-Gleneagle-Ct,-Clayton,-GA-30525",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30525"
+},
+"names": [
+"Helen V Henderson"
+],
+"type": "Individual"
+},
+"ownerOccupied": true,
+"propertyTaxes": {
+"2024": {
+"total": 1331,
+"year": 2024
+},
+"2025": {
+"total": 1510,
+"year": 2025
+}
+},
+"propertyType": "Condo",
+"squareFootage": 1496,
+"state": "GA",
+"stateFips": "13",
+"subdivision": "AVALON PK/KINGWOOD RESIDENCE P",
+"taxAssessments": {
+"2024": {
+"improvements": 74904,
+"land": 10000,
+"value": 84904,
+"year": 2024
+},
+"2025": {
+"improvements": 86101,
+"land": 10000,
+"value": 96101,
+"year": 2025
+}
+},
+"yearBuilt": 2003,
+"zipCode": "30525",
+"zoning": "R3"
 },
 "listing:1162-Blacks-Creek-Dr,-Clayton,-GA-30525": {
 "addressLine1": "1162 Blacks Creek Dr",
@@ -193,6 +292,29 @@
 "yearBuilt": 1986,
 "zipCode": "30552",
 "zoning": "R1"
+},
+"listing:140-Cove-View-Ln,-Clarkesville,-GA-30523": {
+"addressLine1": "140 Cove View Ln",
+"addressLine2": null,
+"bathrooms": 5.5,
+"bedrooms": 4,
+"city": "Clarkesville",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "140 Cove View Ln, Clarkesville, GA 30523",
+"hoa": {
+"fee": 500
+},
+"id": "140-Cove-View-Ln,-Clarkesville,-GA-30523",
+"latitude": 34.827481,
+"longitude": -83.589142,
+"lotSize": 44039,
+"propertyType": "Single Family",
+"squareFootage": 4942,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2026,
+"zipCode": "30523"
 },
 "listing:15-Mississippi-Ln,-Tiger,-GA-30576": {
 "addressLine1": "15 Mississippi Ln",
@@ -351,6 +473,29 @@
 "yearBuilt": 2024,
 "zipCode": "30568"
 },
+"listing:175-Waters-Edge-Ln,-Clarkesville,-GA-30523": {
+"addressLine1": "175 Waters Edge Ln",
+"addressLine2": null,
+"bathrooms": 4.5,
+"bedrooms": 4,
+"city": "Clarkesville",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "175 Waters Edge Ln, Clarkesville, GA 30523",
+"hoa": {
+"fee": 600
+},
+"id": "175-Waters-Edge-Ln,-Clarkesville,-GA-30523",
+"latitude": 34.82919502,
+"longitude": -83.58912819,
+"lotSize": 43560,
+"propertyType": "Single Family",
+"squareFootage": 3219,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2026,
+"zipCode": "30523"
+},
 "listing:24-Turtle-Hill-Ln,-Clayton,-GA-30525": {
 "addressLine1": "24 Turtle Hill Ln",
 "addressLine2": null,
@@ -436,6 +581,31 @@
 "yearBuilt": 2006,
 "zipCode": "30525",
 "zoning": "R1"
+},
+"listing:2615-Bridge-Creek-Rd,-Tiger,-GA-30576": {
+"addressLine1": "2615 Bridge Creek Rd",
+"addressLine2": null,
+"city": "Tiger",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "2615 Bridge Creek Rd, Tiger, GA 30576",
+"history": {
+"2025-03-26": {
+"date": "2025-03-26T00:00:00.000Z",
+"event": "Sale",
+"price": 221200
+}
+},
+"id": "2615-Bridge-Creek-Rd,-Tiger,-GA-30576",
+"lastSaleDate": "2025-03-26T00:00:00.000Z",
+"lastSalePrice": 221200,
+"latitude": 34.854368,
+"longitude": -83.472338,
+"lotSize": 273121,
+"propertyType": "Land",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30576"
 },
 "listing:3-Round-Top-Dr,-Clayton,-GA-30525": {
 "addressLine1": "3 Round Top Dr",
@@ -535,6 +705,40 @@
 "yearBuilt": 2000,
 "zipCode": "30525",
 "zoning": "A"
+},
+"listing:480-Sky-High-Dr,-Sky-Valley,-GA-30537": {
+"addressLine1": "480 Sky High Dr",
+"addressLine2": null,
+"bathrooms": 3,
+"bedrooms": 4,
+"city": "Sky Valley",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "480 Sky High Dr, Sky Valley, GA 30537",
+"history": {
+"2013-02-22": {
+"date": "2013-02-22T00:00:00.000Z",
+"event": "Sale",
+"price": 85000
+},
+"2021-05-10": {
+"date": "2021-05-10T00:00:00.000Z",
+"event": "Sale",
+"price": 248500
+}
+},
+"id": "480-Sky-High-Dr,-Sky-Valley,-GA-30537",
+"lastSaleDate": "2021-05-10T00:00:00.000Z",
+"lastSalePrice": 248500,
+"latitude": 34.99286,
+"longitude": -83.324124,
+"lotSize": 21780,
+"propertyType": "Single Family",
+"squareFootage": 3824,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 1981,
+"zipCode": "30537"
 },
 "listing:616-And-624-River-Vista-Dr,-Dillard,-GA-30537": {
 "addressLine1": "616 And 624 River Vista Dr",
@@ -675,6 +879,51 @@
 "yearBuilt": 2001,
 "zipCode": "30525"
 },
+"listing:854-Saddleback-Cir,-Dillard,-GA-30537": {
+"addressLine1": "854 Saddleback Cir",
+"addressLine2": null,
+"bathrooms": 4,
+"bedrooms": 3,
+"city": "Dillard",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "854 Saddleback Cir, Dillard, GA 30537",
+"history": {
+"2017-03-24": {
+"date": "2017-03-24T00:00:00.000Z",
+"event": "Sale",
+"price": 235000
+}
+},
+"id": "854-Saddleback-Cir,-Dillard,-GA-30537",
+"lastSaleDate": "2017-03-24T00:00:00.000Z",
+"lastSalePrice": 235000,
+"latitude": 34.984263,
+"longitude": -83.33237,
+"lotSize": 18731,
+"propertyType": "Single Family",
+"squareFootage": 2656,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 1984,
+"zipCode": "30537"
+},
+"listing:Orchid-Trl,-Clayton,-GA-30525": {
+"addressLine1": "Orchid Trl",
+"addressLine2": null,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "Orchid Trl, Clayton, GA 30525",
+"id": "Orchid-Trl,-Clayton,-GA-30525",
+"latitude": 34.875682,
+"longitude": -83.379629,
+"lotSize": 16335,
+"propertyType": "Land",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30525"
+},
 "listing:River-Vista-Dr,-Lot-390,-Dillard,-GA-30537": {
 "addressLine1": "River Vista Dr",
 "addressLine2": "Lot 390",
@@ -689,6 +938,25 @@
 "latitude": 34.984523,
 "longitude": -83.365689,
 "lotSize": 2614,
+"propertyType": "Land",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30537"
+},
+"listing:River-Vista-Dr,-Lot-398,-Dillard,-GA-30537": {
+"addressLine1": "River Vista Dr",
+"addressLine2": "Lot 398",
+"city": "Dillard",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "River Vista Dr, Lot 398, Dillard, GA 30537",
+"hoa": {
+"fee": 152
+},
+"id": "River-Vista-Dr,-Lot-398,-Dillard,-GA-30537",
+"latitude": 34.985346,
+"longitude": -83.367446,
+"lotSize": 1742,
 "propertyType": "Land",
 "state": "GA",
 "stateFips": "13",
