@@ -1,7 +1,23 @@
 {
 "_usage": {
 "2026-11": 10,
-"2026-12": 20
+"2026-12": 30
+},
+"listing:0-Wood-Sorrel-Ln,-Lot-775,-Clayton,-GA-30525": {
+"addressLine1": "0 Wood Sorrel Ln",
+"addressLine2": "Lot 775",
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "0 Wood Sorrel Ln, Lot 775, Clayton, GA 30525",
+"id": "0-Wood-Sorrel-Ln,-Lot-775,-Clayton,-GA-30525",
+"latitude": 34.872082,
+"longitude": -83.36632,
+"lotSize": 21780,
+"propertyType": "Land",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30525"
 },
 "listing:1029-Presshaven-Hill-Rd,-Lakemont,-GA-30552": {
 "addressLine1": "1029 Presshaven Hill Rd",
@@ -582,6 +598,83 @@
 "zipCode": "30525",
 "zoning": "R1"
 },
+"listing:242-Old-Chechero-Rd,-Clayton,-GA-30525": {
+"addressLine1": "242 Old Chechero Rd",
+"addressLine2": null,
+"assessorID": "C015 061",
+"bathrooms": 2,
+"bedrooms": 2,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Aluminum / Vinyl Siding",
+"foundationType": "Footing",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Composition Shingle"
+},
+"formattedAddress": "242 Old Chechero Rd, Clayton, GA 30525",
+"history": {
+"2019-09-20": {
+"date": "2019-09-20T00:00:00.000Z",
+"event": "Sale",
+"price": 131000
+},
+"2024-11-22": {
+"date": "2024-11-22T00:00:00.000Z",
+"event": "Sale",
+"price": 242500
+}
+},
+"id": "242-Old-Chechero-Rd,-Clayton,-GA-30525",
+"lastSaleDate": "2024-11-22T00:00:00.000Z",
+"lastSalePrice": 242500,
+"latitude": 34.871906,
+"legalDescription": "08TY SPLIT",
+"longitude": -83.394625,
+"lotSize": 21780,
+"owner": {
+"mailingAddress": {
+"addressLine1": "PO BOX 1394",
+"addressLine2": null,
+"city": "Clayton",
+"formattedAddress": "PO BOX 1394, Clayton, GA 30525",
+"id": "PO-BOX-1394,-Clayton,-GA-30525",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30525"
+},
+"names": [
+"Audrey Farmer"
+],
+"type": "Individual"
+},
+"ownerOccupied": true,
+"propertyTaxes": {
+"2023": {
+"total": 1267,
+"year": 2023
+}
+},
+"propertyType": "Single Family",
+"squareFootage": 1056,
+"state": "GA",
+"stateFips": "13",
+"taxAssessments": {
+"2023": {
+"improvements": 42578,
+"land": 8000,
+"value": 50578,
+"year": 2023
+}
+},
+"yearBuilt": 2006,
+"zipCode": "30525",
+"zoning": "R3"
+},
 "listing:2615-Bridge-Creek-Rd,-Tiger,-GA-30576": {
 "addressLine1": "2615 Bridge Creek Rd",
 "addressLine2": null,
@@ -629,6 +722,101 @@
 "stateFips": "13",
 "yearBuilt": 1999,
 "zipCode": "30525"
+},
+"listing:407-Warwoman-Rd,-Clayton,-GA-30525": {
+"addressLine1": "407 Warwoman Rd",
+"addressLine2": null,
+"assessorID": "C019 029",
+"bathrooms": 1,
+"bedrooms": 2,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Aluminum / Vinyl Siding",
+"fireplace": true,
+"foundationType": "Pier / Post & Beam",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Composition Shingle"
+},
+"formattedAddress": "407 Warwoman Rd, Clayton, GA 30525",
+"history": {
+"2005-06-24": {
+"date": "2005-06-24T00:00:00.000Z",
+"event": "Sale",
+"price": 84000
+}
+},
+"id": "407-Warwoman-Rd,-Clayton,-GA-30525",
+"lastSaleDate": "2005-06-24T00:00:00.000Z",
+"lastSalePrice": 84000,
+"latitude": 34.880559,
+"legalDescription": "LOT 26 LD 2 LL 22",
+"longitude": -83.390487,
+"lotSize": 8535,
+"owner": {
+"mailingAddress": {
+"addressLine1": "407 Warwoman Rd",
+"addressLine2": null,
+"city": "Clayton",
+"formattedAddress": "407 Warwoman Rd, Clayton, GA 30525",
+"id": "407-Warwoman-Rd,-Clayton,-GA-30525",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30525"
+},
+"names": [
+"John A Rheault",
+"Rebecca V Rheault"
+],
+"type": "Individual"
+},
+"ownerOccupied": true,
+"propertyTaxes": {
+"2023": {
+"total": 641,
+"year": 2023
+},
+"2024": {
+"total": 669,
+"year": 2024
+},
+"2025": {
+"total": 684,
+"year": 2025
+}
+},
+"propertyType": "Single Family",
+"squareFootage": 1672,
+"state": "GA",
+"stateFips": "13",
+"subdivision": "J T DAVIS ADD",
+"taxAssessments": {
+"2023": {
+"improvements": 28468,
+"land": 6800,
+"value": 35268,
+"year": 2023
+},
+"2024": {
+"improvements": 30448,
+"land": 8500,
+"value": 38948,
+"year": 2024
+},
+"2025": {
+"improvements": 32428,
+"land": 8500,
+"value": 40928,
+"year": 2025
+}
+},
+"yearBuilt": 1930,
+"zipCode": "30525",
+"zoning": "R1"
 },
 "listing:453-Number-10-Ln,-Clayton,-GA-30525": {
 "addressLine1": "453 Number 10 Ln",
@@ -739,6 +927,103 @@
 "stateFips": "13",
 "yearBuilt": 1981,
 "zipCode": "30537"
+},
+"listing:527-Abby-Ln,-Clayton,-GA-30525": {
+"addressLine1": "527 Abby Ln",
+"addressLine2": null,
+"bathrooms": 2.5,
+"bedrooms": 3,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "527 Abby Ln, Clayton, GA 30525",
+"id": "527-Abby-Ln,-Clayton,-GA-30525",
+"latitude": 34.843379,
+"longitude": -83.387292,
+"lotSize": 44867,
+"propertyType": "Single Family",
+"squareFootage": 2000,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2023,
+"zipCode": "30525"
+},
+"listing:59-Ritchie-Rd,-Tiger,-GA-30576": {
+"addressLine1": "59 Ritchie Rd",
+"addressLine2": null,
+"assessorID": "024D 018B",
+"bathrooms": 2,
+"bedrooms": 4,
+"city": "Tiger",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"architectureType": "Mobile Home",
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Vinyl",
+"fireplace": true,
+"floorCount": 1,
+"foundationType": "Pier / Post & Beam",
+"heating": true,
+"heatingType": "Gravity",
+"roofType": "Metal"
+},
+"formattedAddress": "59 Ritchie Rd, Tiger, GA 30576",
+"history": {
+"2015-10-01": {
+"date": "2015-10-01T00:00:00.000Z",
+"event": "Sale",
+"price": 98500
+}
+},
+"id": "59-Ritchie-Rd,-Tiger,-GA-30576",
+"lastSaleDate": "2015-10-01T00:00:00.000Z",
+"lastSalePrice": 98500,
+"latitude": 34.824854,
+"legalDescription": "LOTS 4 & 5",
+"longitude": -83.501317,
+"lotSize": 90169,
+"owner": {
+"mailingAddress": {
+"addressLine1": "59 Ritchie Rd",
+"addressLine2": null,
+"city": "Tiger",
+"formattedAddress": "59 Ritchie Rd, Tiger, GA 30576",
+"id": "59-Ritchie-Rd,-Tiger,-GA-30576",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30576"
+},
+"names": [
+"Charles S Brawley",
+"Ashley D Reed"
+],
+"type": "Individual"
+},
+"ownerOccupied": true,
+"propertyTaxes": {
+"2024": {
+"total": 491,
+"year": 2024
+}
+},
+"propertyType": "Manufactured",
+"squareFootage": 1728,
+"state": "GA",
+"stateFips": "13",
+"subdivision": "BRIDGE CRK FARMS PH 01",
+"taxAssessments": {
+"2024": {
+"improvements": 18203,
+"land": 14407,
+"value": 32610,
+"year": 2024
+}
+},
+"yearBuilt": 1998,
+"zipCode": "30576",
+"zoning": "A"
 },
 "listing:616-And-624-River-Vista-Dr,-Dillard,-GA-30537": {
 "addressLine1": "616 And 624 River Vista Dr",
@@ -908,6 +1193,54 @@
 "yearBuilt": 1984,
 "zipCode": "30537"
 },
+"listing:93-Big-Bear-Trl,-Sky-Valley,-GA-30537": {
+"addressLine1": "93 Big Bear Trl",
+"addressLine2": null,
+"bathrooms": 4,
+"bedrooms": 4,
+"city": "Sky Valley",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "93 Big Bear Trl, Sky Valley, GA 30537",
+"history": {
+"2023-11-09": {
+"date": "2023-11-09T00:00:00.000Z",
+"event": "Sale",
+"price": 635000
+}
+},
+"id": "93-Big-Bear-Trl,-Sky-Valley,-GA-30537",
+"lastSaleDate": "2023-11-09T00:00:00.000Z",
+"lastSalePrice": 635000,
+"latitude": 34.988546,
+"longitude": -83.325845,
+"lotSize": 21780,
+"propertyType": "Single Family",
+"squareFootage": 2640,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 1980,
+"zipCode": "30537"
+},
+"listing:Long-Laurel-Ridge-Dr,-Lakemont,-GA-30552": {
+"addressLine1": "Long Laurel Ridge Dr",
+"addressLine2": null,
+"city": "Lakemont",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "Long Laurel Ridge Dr, Lakemont, GA 30552",
+"hoa": {
+"fee": 137
+},
+"id": "Long-Laurel-Ridge-Dr,-Lakemont,-GA-30552",
+"latitude": 34.76942,
+"longitude": -83.39942,
+"lotSize": 43124,
+"propertyType": "Land",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30552"
+},
 "listing:Orchid-Trl,-Clayton,-GA-30525": {
 "addressLine1": "Orchid Trl",
 "addressLine2": null,
@@ -919,6 +1252,22 @@
 "latitude": 34.875682,
 "longitude": -83.379629,
 "lotSize": 16335,
+"propertyType": "Land",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30525"
+},
+"listing:Rickenbacker-Dr,-Lot-110,-Clayton,-GA-30525": {
+"addressLine1": "Rickenbacker Dr",
+"addressLine2": "Lot 110",
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "Rickenbacker Dr, Lot 110, Clayton, GA 30525",
+"id": "Rickenbacker-Dr,-Lot-110,-Clayton,-GA-30525",
+"latitude": 34.870124,
+"longitude": -83.411179,
+"lotSize": 65776,
 "propertyType": "Land",
 "state": "GA",
 "stateFips": "13",
