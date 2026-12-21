@@ -1,7 +1,7 @@
 {
 "_usage": {
 "2026-11": 10,
-"2026-12": 30
+"2026-12": 40
 },
 "listing:0-Wood-Sorrel-Ln,-Lot-775,-Clayton,-GA-30525": {
 "addressLine1": "0 Wood Sorrel Ln",
@@ -723,6 +723,78 @@
 "yearBuilt": 1999,
 "zipCode": "30525"
 },
+"listing:341-Abby-Ln,-Clayton,-GA-30525": {
+"addressLine1": "341 Abby Ln",
+"addressLine2": null,
+"bathrooms": 3.5,
+"bedrooms": 4,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "341 Abby Ln, Clayton, GA 30525",
+"hoa": {
+"fee": 29
+},
+"id": "341-Abby-Ln,-Clayton,-GA-30525",
+"latitude": 34.840826,
+"longitude": -83.389233,
+"lotSize": 45738,
+"propertyType": "Single Family",
+"squareFootage": 3063,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2026,
+"zipCode": "30525"
+},
+"listing:3734-Seed-Lake-Rd,-Lakemont,-GA-30552": {
+"addressLine1": "3734 Seed Lake Rd",
+"addressLine2": null,
+"bathrooms": 6.5,
+"bedrooms": 4,
+"city": "Lakemont",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "3734 Seed Lake Rd, Lakemont, GA 30552",
+"id": "3734-Seed-Lake-Rd,-Lakemont,-GA-30552",
+"latitude": 34.761992,
+"longitude": -83.503729,
+"lotSize": 6098,
+"propertyType": "Single Family",
+"squareFootage": 1772,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 1958,
+"zipCode": "30552"
+},
+"listing:3781-Blalock-Goldmine-Rd,-Clayton,-GA-30525": {
+"addressLine1": "3781 Blalock Goldmine Rd",
+"addressLine2": null,
+"bathrooms": 2,
+"bedrooms": 4,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "3781 Blalock Goldmine Rd, Clayton, GA 30525",
+"history": {
+"2017-07-05": {
+"date": "2017-07-05T00:00:00.000Z",
+"event": "Sale",
+"price": 1037500
+}
+},
+"id": "3781-Blalock-Goldmine-Rd,-Clayton,-GA-30525",
+"lastSaleDate": "2017-07-05T00:00:00.000Z",
+"lastSalePrice": 1037500,
+"latitude": 34.850942,
+"longitude": -83.572049,
+"lotSize": 16819,
+"propertyType": "Single Family",
+"squareFootage": 1584,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 1963,
+"zipCode": "30525"
+},
 "listing:407-Warwoman-Rd,-Clayton,-GA-30525": {
 "addressLine1": "407 Warwoman Rd",
 "addressLine2": null,
@@ -927,6 +999,99 @@
 "stateFips": "13",
 "yearBuilt": 1981,
 "zipCode": "30537"
+},
+"listing:50-Atlanta-Ln,-Clayton,-GA-30525": {
+"addressLine1": "50 Atlanta Ln",
+"addressLine2": null,
+"assessorID": "LB16A 071",
+"bathrooms": 2,
+"bedrooms": 2,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Wood",
+"fireplace": true,
+"foundationType": "Footing",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Metal"
+},
+"formattedAddress": "50 Atlanta Ln, Clayton, GA 30525",
+"history": {
+"2023-01-05": {
+"date": "2023-01-05T00:00:00.000Z",
+"event": "Sale",
+"price": 180000
+}
+},
+"id": "50-Atlanta-Ln,-Clayton,-GA-30525",
+"lastSaleDate": "2023-01-05T00:00:00.000Z",
+"lastSalePrice": 180000,
+"latitude": 34.859545,
+"legalDescription": "LANDLOT:74 DIST:5 CITY/MUNI/TWP:LAKE BURTON",
+"longitude": -83.51004,
+"lotSize": 5227,
+"owner": {
+"mailingAddress": {
+"addressLine1": "371 Timber Creek Dr",
+"addressLine2": null,
+"city": "Athens",
+"formattedAddress": "371 Timber Creek Dr, Athens, GA 30605",
+"id": "371-Timber-Creek-Dr,-Athens,-GA-30605",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30605"
+},
+"names": [
+"Sara K Mcmanus"
+],
+"type": "Individual"
+},
+"ownerOccupied": false,
+"propertyTaxes": {
+"2024": {
+"total": 1122,
+"year": 2024
+}
+},
+"propertyType": "Single Family",
+"squareFootage": 920,
+"state": "GA",
+"stateFips": "13",
+"taxAssessments": {
+"2024": {
+"improvements": 53895,
+"land": 16000,
+"value": 69895,
+"year": 2024
+}
+},
+"yearBuilt": 1940,
+"zipCode": "30525",
+"zoning": "VC"
+},
+"listing:513-Coleman-Hts,-Rabun-Gap,-GA-30568": {
+"addressLine1": "513 Coleman Hts",
+"addressLine2": null,
+"bathrooms": 2,
+"bedrooms": 2,
+"city": "Rabun Gap",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "513 Coleman Hts, Rabun Gap, GA 30568",
+"id": "513-Coleman-Hts,-Rabun-Gap,-GA-30568",
+"latitude": 34.932586,
+"longitude": -83.406476,
+"lotSize": 47480,
+"propertyType": "Single Family",
+"squareFootage": 1110,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 2016,
+"zipCode": "30568"
 },
 "listing:527-Abby-Ln,-Clayton,-GA-30525": {
 "addressLine1": "527 Abby Ln",
@@ -1135,6 +1300,35 @@
 "yearBuilt": 2005,
 "zipCode": "30552"
 },
+"listing:672-E-Wolf-Creek-Rd,-Lakemont,-GA-30552": {
+"addressLine1": "672 E Wolf Creek Rd",
+"addressLine2": null,
+"bathrooms": 4,
+"bedrooms": 4,
+"city": "Lakemont",
+"county": "Rabun",
+"countyFips": "241",
+"formattedAddress": "672 E Wolf Creek Rd, Lakemont, GA 30552",
+"history": {
+"2022-10-31": {
+"date": "2022-10-31T00:00:00.000Z",
+"event": "Sale",
+"price": 210000
+}
+},
+"id": "672-E-Wolf-Creek-Rd,-Lakemont,-GA-30552",
+"lastSaleDate": "2022-10-31T00:00:00.000Z",
+"lastSalePrice": 210000,
+"latitude": 34.787668,
+"longitude": -83.397627,
+"lotSize": 76666,
+"propertyType": "Single Family",
+"squareFootage": 2016,
+"state": "GA",
+"stateFips": "13",
+"yearBuilt": 1983,
+"zipCode": "30552"
+},
 "listing:71-Jefferson-Ln,-Clayton,-GA-30525": {
 "addressLine1": "71 Jefferson Ln",
 "addressLine2": null,
@@ -1163,6 +1357,83 @@
 "stateFips": "13",
 "yearBuilt": 2001,
 "zipCode": "30525"
+},
+"listing:714-Mckay-Rd,-Lakemont,-GA-30552": {
+"addressLine1": "714 Mckay Rd",
+"addressLine2": null,
+"assessorID": "046D 082",
+"bathrooms": 5,
+"bedrooms": 5,
+"city": "Lakemont",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"architectureType": "Log Cabin / Rustic",
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Wood Shingle",
+"fireplace": true,
+"foundationType": "Footing",
+"garage": true,
+"garageType": "Carport",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Composition Shingle"
+},
+"formattedAddress": "714 Mckay Rd, Lakemont, GA 30552",
+"history": {
+"2011-09-30": {
+"date": "2011-09-30T00:00:00.000Z",
+"event": "Sale",
+"price": 362000
+}
+},
+"id": "714-Mckay-Rd,-Lakemont,-GA-30552",
+"lastSaleDate": "2011-09-30T00:00:00.000Z",
+"lastSalePrice": 362000,
+"latitude": 34.779061,
+"legalDescription": "TRACTS 2, 5B & 7",
+"longitude": -83.40932,
+"lotSize": 347173,
+"owner": {
+"mailingAddress": {
+"addressLine1": "PO BOX 61",
+"addressLine2": null,
+"city": "Lakemont",
+"formattedAddress": "PO BOX 61, Lakemont, GA 30552",
+"id": "PO-BOX-61,-Lakemont,-GA-30552",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30552"
+},
+"names": [
+"Joseph Ottman Lee"
+],
+"type": "Individual"
+},
+"ownerOccupied": false,
+"propertyTaxes": {
+"2023": {
+"total": 4389,
+"year": 2023
+}
+},
+"propertyType": "Single Family",
+"squareFootage": 4676,
+"state": "GA",
+"stateFips": "13",
+"subdivision": "MARY M A WATTS SURV",
+"taxAssessments": {
+"2023": {
+"improvements": 192349,
+"land": 47447,
+"value": 239796,
+"year": 2023
+}
+},
+"yearBuilt": 2001,
+"zipCode": "30552",
+"zoning": "A"
 },
 "listing:854-Saddleback-Cir,-Dillard,-GA-30537": {
 "addressLine1": "854 Saddleback Cir",
@@ -1221,6 +1492,96 @@
 "stateFips": "13",
 "yearBuilt": 1980,
 "zipCode": "30537"
+},
+"listing:95-E-Gate-Terrace-Ln,-Clayton,-GA-30525": {
+"addressLine1": "95 E Gate Terrace Ln",
+"addressLine2": null,
+"assessorID": "C017 015",
+"bathrooms": 2,
+"bedrooms": 3,
+"city": "Clayton",
+"county": "Rabun",
+"countyFips": "241",
+"features": {
+"cooling": true,
+"coolingType": "Central",
+"exteriorType": "Wood",
+"fireplace": true,
+"foundationType": "Footing",
+"garage": true,
+"garageType": "Carport",
+"heating": true,
+"heatingType": "Heat Pump",
+"roofType": "Composition Shingle"
+},
+"formattedAddress": "95 E Gate Terrace Ln, Clayton, GA 30525",
+"history": {
+"2011-11-22": {
+"date": "2011-11-22T00:00:00.000Z",
+"event": "Sale",
+"price": 75000
+},
+"2024-09-06": {
+"date": "2024-09-06T00:00:00.000Z",
+"event": "Sale",
+"price": 180000
+}
+},
+"id": "95-E-Gate-Terrace-Ln,-Clayton,-GA-30525",
+"lastSaleDate": "2024-09-06T00:00:00.000Z",
+"lastSalePrice": 180000,
+"latitude": 34.863039,
+"legalDescription": "LOT 16 LL 1 LD 5",
+"longitude": -83.39722,
+"lotSize": 15246,
+"owner": {
+"mailingAddress": {
+"addressLine1": "214 Spring House Valley Rd",
+"addressLine2": null,
+"city": "Tiger",
+"formattedAddress": "214 Spring House Valley Rd, Tiger, GA 30576",
+"id": "214-Spring-House-Valley-Rd,-Tiger,-GA-30576",
+"state": "GA",
+"stateFips": "13",
+"zipCode": "30576"
+},
+"names": [
+"RITA SISSEL"
+]
+},
+"ownerOccupied": false,
+"propertyTaxes": {
+"2022": {
+"total": 873,
+"year": 2022
+},
+"2023": {
+"total": 841,
+"year": 2023
+}
+},
+"propertyType": "Single Family",
+"squareFootage": 1414,
+"state": "GA",
+"stateFips": "13",
+"subdivision": "EASTGATE",
+"taxAssessments": {
+"2022": {
+"improvements": 37817,
+"land": 6720,
+"value": 44537,
+"year": 2022
+},
+"2023": {
+"improvements": 39236,
+"land": 6720,
+"value": 45956,
+"year": 2023
+}
+},
+"yearBuilt": 1978,
+"zipCode": "30525",
+"zoning": "R1"
 },
 "listing:Long-Laurel-Ridge-Dr,-Lakemont,-GA-30552": {
 "addressLine1": "Long Laurel Ridge Dr",
